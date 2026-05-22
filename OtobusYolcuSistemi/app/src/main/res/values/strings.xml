@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">OtobusYolcuSistemi</string>
+    <string name="textview">Yolcu Girişi</string>
+</resources>
